@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PrintA Privacy Policy — WKos</title>
-  <meta name="description" content="Privacy information for PrintA, an Android app for printing receipts on thermal printers by WKos studio. No personal data collection, ads, accounts, or tracking.">
+  <meta name="description" content="Privacy information for PrintA, an Android app for printing receipts on thermal printers by WKos studio. No ads, no accounts, and printed documents never leave your device.">
   <meta name="theme-color" content="#0d0f12">
   <link rel="canonical" href="https://wkosstudio.github.io/printa/privacy/">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -34,19 +34,20 @@
   </header>
   <main id="main" class="nq-document">
 <h1>PrintA — Privacy Policy</h1>
-  <p class="date">Last updated: November 22, 2026</p>
+  <p class="date">Last updated: December 13, 2026</p>
   <p>This policy applies to PrintA for Android (package <code>ua.printa.app</code>), provided by Vadym Kostariev (WKos studio).</p>
   <h2>What the app does</h2>
   <p>PrintA prints receipts, PDF files, images and text on thermal receipt printers that you connect over a local network, Bluetooth or USB. It can also appear as a printer in the standard Android print dialog.</p>
-  <h2>Data collection and sharing</h2>
-  <p>PrintA does not collect or share personal data. The documents you print are converted on your device and sent only to the printer you selected. They are not sent to us or to third parties. The app contains no advertising, analytics, or third-party tracking SDKs. No account is required or created.</p>
+  <h2>Data collection and analytics</h2>
+  <p>The documents, receipts, images, and text you print are processed strictly on your device and sent only to the printer you selected. They are never sent to us or to third parties. The app contains no advertising, does not use the Android Advertising ID, and requires no account.</p>
+  <p>To understand app stability and improve printing reliability, PrintA uses <strong>Firebase Analytics</strong> (provided by Google LLC) to record anonymous usage events: app launch, opening or changing printer settings, successful printer connection type (Wi-Fi, Bluetooth, BLE, or USB), print success or failure (including technical error type), and in-app purchase status. No printed content, IP addresses of your printers, Bluetooth addresses, or personal contact details are sent to analytics. Data is encrypted in transit and handled in accordance with the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   <h2>Information stored on your device</h2>
   <p>The app stores your printer settings on your device: the connection type, the printer's network address, Bluetooth address or USB identifiers, paper width, print quality options and similar preferences. A document being printed may be kept in a temporary file while it is prepared and is deleted afterwards. Settings remain until you change them, clear the app's storage through Android settings, or uninstall the app. The app disables Android application backup.</p>
   <h2>Purchases</h2>
   <p>The free version prints a note with the app's logo at the bottom of each receipt saying that it was printed with the free version of PrintA. An optional one-time purchase removes this note. The note is also not printed when the system language of your device is Ukrainian; to decide this, PrintA reads the device's language setting, which is used on the device only and is not sent anywhere. Purchases are processed by Google Play; PrintA receives only the confirmation that the purchase belongs to your Google account and does not receive your payment details. Google's handling of purchase data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   <h2>Permissions and system access</h2>
   <ul>
-    <li><strong>Network access:</strong> connects to the printer on your local network and searches the local network for printers when you ask for it. Purchases use Google Play.</li>
+    <li><strong>Network access:</strong> connects to the printer on your local network and searches the local network for printers when you ask for it. Purchases use Google Play, and anonymous usage events are sent to Firebase Analytics.</li>
     <li><strong>Nearby devices (Bluetooth):</strong> lists printers paired with your phone, searches for Bluetooth LE printers when you ask for it, and connects to the printer you select. PrintA does not use Bluetooth to determine your location.</li>
     <li><strong>Location (Android 11 and older only):</strong> Android requires this permission for a Bluetooth LE search on those versions. PrintA does not read or store your location.</li>
     <li><strong>USB devices:</strong> sends print data to a printer you connect by cable, after you allow access in the Android dialog.</li>
