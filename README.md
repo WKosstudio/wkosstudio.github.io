@@ -175,3 +175,7 @@ fallback links are provided in both languages. Hosting/workflow unchanged.
 ## Car Hero Google Play icon and screenshots update — November 24, 2026
 
 Updated `assets/carhero/icon.png` from the approved Google Play F1 icon (`CarHero_Icon_F1_GooglePlay_512.png`, 512×512 RGBA, applied November 13, 2026) and updated both EN and UK Car Hero galleries to the approved six-image `v012` Google Play sets (`screenshot-v012-01..06-{en-US,uk}.webp` lossless WebP + 540×960 `thumb-v012-01..06-{en-US,uk}.webp`). Earlier `v008` assets remain preserved for existing links.
+
+## Car Hero release status update — December 15, 2026
+
+Car Hero Survivor IO is released on Google Play (`https://play.google.com/store/apps/details?id=com.wkos.car.hero.survivor.io`). Replaced pre-registration and pre-release status copy, buttons, metadata, FAQs and footers with released Google Play download CTAs across `/games/car-hero-survivor-io/`, `/games/car-hero-survivor-io/uk/`, `/carhero/support/`, `/carhero/car-hero-survivor-io-terms/` and `/carhero/car-hero-survivor-io-privacy/`.
