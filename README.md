@@ -179,3 +179,10 @@ Updated `assets/carhero/icon.png` from the approved Google Play F1 icon (`CarHer
 ## Car Hero release status update — December 15, 2026
 
 Car Hero Survivor IO is released on Google Play (`https://play.google.com/store/apps/details?id=com.wkos.car.hero.survivor.io`). Replaced pre-registration and pre-release status copy, buttons, metadata, FAQs and footers with released Google Play download CTAs across `/games/car-hero-survivor-io/`, `/games/car-hero-survivor-io/uk/`, `/carhero/support/`, `/carhero/car-hero-survivor-io-terms/` and `/carhero/car-hero-survivor-io-privacy/`.
+
+## Gadget Rewind: ASMR Repair · December 19, 2026
+
+- The English and Ukrainian game pages live at `/games/gadget-rewind/` and `/games/gadget-rewind/uk/`. The catalogue keeps the previous three titles in order and adds Gadget Rewind fourth. Both detail pages link to the WKos email updates section while the Google Play listing is pending. Verify public availability before adding a store button.
+- The shared banner, icon and six localized Unity screenshots per language come from the approved Android store package. Full-size WebP files are lossless, with smaller thumbnails. The 600 × 900 catalogue cover uses the icon and the site's Exo 2 font. The gallery works with links, keyboard navigation and a native dialog.
+- Preserve the installed game's URLs `/cozyfix/cozy-fix-privacy/` and `/cozyfix/cozy-fix-terms/`, including the `#data-deletion` anchor. Bilingual help is at `/cozyfix/support/`. Android package `com.wkos.gadget.rewind.asmr.repair`.
+- Version 0.1.0 (22) uses Unity diagnostics. Google AdMob and Google Analytics for Firebase are planned for Android. Recheck the shipped SDKs, consent options, enabled ad partners, retention and Google Play declarations before releasing a version that enables them. The static game pages do not load these SDKs.
