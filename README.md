@@ -186,3 +186,8 @@ Car Hero Survivor IO is released on Google Play (`https://play.google.com/store/
 - The shared banner, icon and six localized Unity screenshots per language come from the approved Android store package. Full-size WebP files are lossless, with smaller thumbnails. The 600 × 900 catalogue cover uses the icon and the site's Exo 2 font. The gallery works with links, keyboard navigation and a native dialog.
 - Preserve the installed game's URLs `/cozyfix/cozy-fix-privacy/` and `/cozyfix/cozy-fix-terms/`, including the `#data-deletion` anchor. Bilingual help is at `/cozyfix/support/`. Android package `com.wkos.gadget.rewind.asmr.repair`.
 - Version 0.1.0 (22) uses Unity diagnostics. Google AdMob and Google Analytics for Firebase are planned for Android. Recheck the shipped SDKs, consent options, enabled ad partners, retention and Google Play declarations before releasing a version that enables them. The static game pages do not load these SDKs.
+
+## Gadget Rewind order & Google Play CTA update · December 20, 2026
+
+- Owner-confirmed catalogue order on `/` and `/games/`: **Sort That Cash!** first, **Gadget Rewind: ASMR Repair** second, **Car Hero Survivor IO** third, and **Dice Imprint Quest Puzzle** fourth.
+- Replaced the Gadget Rewind email-updates CTA with `Get it on Google Play` (`Отримати в Google Play` on `/games/gadget-rewind/uk/`) linking directly to `https://play.google.com/store/apps/details?id=com.wkos.gadget.rewind.asmr.repair` without pre-registration wording on the cards or game pages.
