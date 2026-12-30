@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wkosstudio.carstats.ai.app",
+      "sha256_cert_fingerprints": [
+        "17:C8:18:0A:87:95:7D:D9:58:31:ED:8B:7F:04:DB:D1:A0:6F:C6:03:24:31:67:DD:5D:9D:9B:0A:20:04:CF:82",
+        "A7:5F:A3:E7:25:40:FB:0E:2F:87:97:27:FF:DE:BB:B3:25:FE:38:20:26:2D:E7:7D:B5:DD:04:5C:B9:89:4C:1F"
+      ]
+    }
+  }
+]
