@@ -63,3 +63,14 @@ footer .wrap{justify-content:space-between;flex-wrap:wrap;padding:32px 0;gap:22p
 @media(max-width:900px){.wrap{width:calc(100% - 56px)}.hero{grid-template-columns:1.25fr 1fr;gap:3%}h1{font-size:48px}button{padding:12px 15px}.columns{gap:23px}.faq{grid-template-columns:1fr 1.7fr;gap:5%}}
 @media(max-width:740px){.wrap{width:min(100% - 40px,540px)}header{min-height:72px;gap:8px}.brand{font-size:21px;gap:8px}.brand img{width:34px;height:34px}nav{gap:13px;font-size:14px}.desktop{display:none}.lang{padding:8px 11px}.hero,.columns,.faq{display:flex;flex-direction:column;align-items:stretch}.hero{gap:34px;padding:38px 0 50px}h1{font-size:clamp(36px,9.7vw,54px);margin:16px 0}.lead{font-size:17px}.eyebrow{font-size:11px}.switch{margin-top:22px;width:100%}button{font-size:15px;flex:1;padding:12px 6px}.status{font-size:13px;margin-top:17px}.phone{width:min(75%,280px)}.preview:before{width:min(100%,410px)}.preview:after{width:min(96%,394px)}.night,.faq{padding:50px 0}.faq{gap:32px}.document{margin:40px 0 66px}.document h2{font-size:23px}.links{gap:15px}summary{font-size:17px}}
 @media(max-width:380px){.optional{display:none}button{font-size:14px}.document h1{font-size:31px}}
+/* The public product preview follows the dark promotional palette. */
+body:has(.hero){--ink:#FCF9F1;--accent:#FFC34D;--line:#35404A;--quiet:#C0C9CE;color-scheme:dark;color:var(--ink);background:#111517}
+body:has(.hero) .lang{border-color:#536168}
+body:has(.hero) .preview:before{background:#232B30}
+body:has(.hero) .preview:after{background:repeating-conic-gradient(#C4A16B 0deg .6deg,transparent .6deg 5deg)}
+body:has(.hero) .phone{background:#070B0D;box-shadow:0 25px 55px -10px #0009,0 0 0 2px #4D595F}
+body:has(.hero) button:hover{background:#33404A}
+body:has(.hero) button[aria-pressed=true]{color:#231B0B;background:#FFC146}
+body:has(.hero) .status:before{background:#FFC146;border-color:#423625}
+body:has(.hero) a:hover{color:#FFE5AB}
+body:has(.hero) .skip{background:#111517}
